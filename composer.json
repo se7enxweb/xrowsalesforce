@@ -1,5 +1,6 @@
 {
     "name": "xrow/xrowsalesforce",
+    "type": "exponential-extension",
     "description": "Interface for Salesforce via xrowformgenerator",
     "require": {
         "developerforce/force.com-toolkit-for-php": "1.0.*@dev"
@@ -13,5 +14,8 @@
             "role": "Developer"
         }
     ],
-    "minimum-stability": "dev"
+    "minimum-stability": "dev",
+    "extra": {
+        "exponential": { "status": "approved" }
+    }
 }
