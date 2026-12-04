@@ -1,7 +1,7 @@
 {
-    "name": "xrow/xrowsalesforce",
+    "name": "se7enxweb/xrowsalesforce",
     "type": "exponential-extension",
-    "description": "Interface for Salesforce via xrowformgenerator",
+    "description": "Sends Exponential form submissions from xrowformgenerator to Salesforce CRM.",
     "require": {
         "developerforce/force.com-toolkit-for-php": "1.0.*@dev"
     },
